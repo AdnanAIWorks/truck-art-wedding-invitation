@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-emerald-deep: #053328;
+    --color-teal-vibrant: #00A896;
+    --color-royal-blue: #0B2545;
+    --color-mustard-gold: #F4B41A;
+    --color-bright-magenta: #D81B60;
+    --color-deep-red: #9E1B32;
+    --color-orange-festive: #FF6F00;
+    --color-gold-metallic: #E5A93C;
+    --color-warm-ivory: #FFF8E7;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background-color: #061512;
+    color: #FFF8E7;
+    font-family: 'Outfit', sans-serif;
+    overflow-x: hidden;
+  }
+
+  #root {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    min-height: 100svh;
+  }
+}
+
+.font-urdu {
+  font-family: 'Noto Nastaliq Urdu', 'Gulzar', 'Amiri', serif;
+  line-height: 2.2;
+  direction: rtl;
+}
+
+.font-urdu-title {
+  font-family: 'Gulzar', 'Noto Nastaliq Urdu', serif;
+  direction: rtl;
+}
+
+.font-serif-royal {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-display-ornate {
+  font-family: 'Cinzel Decorative', serif;
+}
+
+.font-folk {
+  font-family: 'Rozha One', serif;
+}
+
+.font-plate {
+  font-family: 'Bungee', 'Impact', sans-serif;
+  letter-spacing: 0.1em;
+}
+
+/* Pakistani Truck Art Shimmer & Glows */
+@keyframes goldShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFE082 0%, #FFD54F 25%, #FFF9C4 50%, #FFB300 75%, #FFA000 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShimmer 4s linear infinite;
+}
+
+.gold-border {
+  border-image: linear-gradient(to right, #B78628, #FCC201, #FDE08B, #C08D2C) 1;
+}
+
+.truck-mirror-chamki {
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6), inset 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.truck-tassel-swing {
+  transform-origin: top center;
+  animation: tasselSway 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes tasselSway {
+  0% { transform: rotate(-8deg); }
+  100% { transform: rotate(8deg); }
+}
+
+.truck-wheel-spin {
+  animation: wheelSpin 1.2s linear infinite;
+}
+
+@keyframes wheelSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Chamak Patti Reflective Stripe Pattern */
+.chamak-patti-border {
+  background: repeating-linear-gradient(
+    45deg,
+    #D81B60,
+    #D81B60 12px,
+    #F4B41A 12px,
+    #F4B41A 24px,
+    #00A896 24px,
+    #00A896 36px,
+    #FF6F00 36px,
+    #FF6F00 48px
+  );
+}
+
+.chamak-patti-thin {
+  background: repeating-linear-gradient(
+    90deg,
+    #E91E63 0px,
+    #E91E63 8px,
+    #FFD700 8px,
+    #FFD700 16px,
+    #00B4D8 16px,
+    #00B4D8 24px,
+    #4CAF50 24px,
+    #4CAF50 32px
+  );
+}
+
+/* Glassmorphism with Truck Art Frame */
+.truck-glass-card {
+  background: rgba(11, 37, 30, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(244, 180, 26, 0.5);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(244, 180, 26, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #051612;
+}
+::-webkit-scrollbar-thumb {
+  background: #F4B41A;
+  border-radius: 3px;
+}
